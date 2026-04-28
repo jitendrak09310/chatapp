@@ -1,0 +1,10 @@
+package com.chatapp.chat.dto;
+
+import lombok.Data;
+
+@Data
+public class ChatResponse {
+
+	private String status;
+	private String messageId;
+}

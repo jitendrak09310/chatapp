@@ -1,0 +1,7 @@
+package com.chatapp.chat.dto;
+
+public class ChatResponse {
+
+	private String status;
+	private String messageId;
+}
